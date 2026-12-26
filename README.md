@@ -31,4 +31,10 @@ python -m streamlit run app.py
 
 ## Limitations
 This is a learning project. The small dataset limits reliability.
-Predictions should not be used for real placement decisions.
+Predictions should not be used for real placement decisions.## Dataset Setup
+
+Download the dataset from [Kaggle](https://www.kaggle.com/datasets/benroshan/factors-affecting-campus-placement).
+
+Place `Placement_Data_Full_Class.csv` in the project folder.
+
+Run `python clean_data.py` before starting the app.
